@@ -4,7 +4,7 @@ export default function Hero() {
   return (
     <section id="top" className="hero">
       <div className="hero__image">
-        <img src="/images/group-photo.jpg" alt="The Higher Keys performing together" />
+        <img src="/images/HIGHER-KEYS-758.jpg" alt="The Higher Keys performing together" />
       </div>
       <div className="hero__scrim" />
 

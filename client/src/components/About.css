@@ -58,7 +58,7 @@
 
 .about__figure img {
   width: 100%;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 4 / 3.5;
   object-fit: cover;
   transition: transform 0.6s ease;
 }

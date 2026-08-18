@@ -23,7 +23,7 @@ export default function Nav() {
     <header className={`nav ${scrolled ? 'nav--solid' : ''}`}>
       <div className="wrap nav__row">
         <a href="#top" className="nav__mark">
-          <span className="nav__mark-hk">HK</span>
+
           <span className="nav__mark-text">
             The Higher Keys
             <em>Est. Brown University</em>
