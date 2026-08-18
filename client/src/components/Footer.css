@@ -1,0 +1,33 @@
+.footer {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.footer__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 26px 0;
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+  flex-wrap: wrap;
+}
+
+.footer__mark {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1rem;
+}
+
+.footer__meta {
+  opacity: 0.6;
+}
+
+.footer__back {
+  opacity: 0.75;
+  transition: opacity 0.2s ease;
+}
+.footer__back:hover {
+  opacity: 1;
+}

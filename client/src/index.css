@@ -1,0 +1,191 @@
+/* ---------------------------------------------------------------
+   The Higher Keys — design tokens
+   Warm ivory / near-black ink / deep wine burgundy. No pure black,
+   no pure white — everything is slightly warmed to feel printed,
+   not rendered.
+------------------------------------------------------------------ */
+:root {
+  --ink: #1a1113;
+  --ink-soft: #4a3a3e;
+  --paper: #f7f1e9;
+  --paper-dim: #efe5d8;
+  --burgundy-950: #250810;
+  --burgundy-900: #3a0d1a;
+  --burgundy-700: #5c1220;
+  --burgundy-600: #7a1c2b;
+  --burgundy-500: #93283a;
+  --burgundy-tint: #f1e2e2;
+  --line-on-paper: rgba(26, 17, 19, 0.14);
+  --line-on-dark: rgba(247, 241, 233, 0.18);
+
+  --font-display: 'Fraunces', 'Iowan Old Style', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --wrap: 1240px;
+  --gutter: clamp(24px, 5vw, 72px);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+p {
+  margin: 0;
+}
+
+button, input, textarea {
+  font-family: inherit;
+}
+
+/* Fine paper-grain overlay — subtle, fixed, never blocks interaction */
+.grain {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  opacity: 0.035;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.wrap {
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding-left: var(--gutter);
+  padding-right: var(--gutter);
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6em;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--burgundy-600);
+}
+
+.eyebrow::before {
+  content: '';
+  width: 1.6em;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.6;
+}
+
+.eyebrow--light {
+  color: var(--burgundy-tint);
+}
+
+.rule {
+  height: 1px;
+  background: var(--line-on-paper);
+  border: none;
+  width: 100%;
+}
+
+.index-mark {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+  opacity: 0.55;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6em;
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.95em 1.7em;
+  border-radius: 2px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.2s ease;
+}
+
+.btn-primary {
+  background: var(--burgundy-700);
+  color: var(--paper);
+}
+.btn-primary:hover {
+  background: var(--burgundy-600);
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--paper);
+  border-color: var(--line-on-dark);
+}
+.btn-outline:hover {
+  background: rgba(247, 241, 233, 0.08);
+  border-color: var(--paper);
+}
+
+.btn-outline-dark {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--line-on-paper);
+}
+.btn-outline-dark:hover {
+  border-color: var(--burgundy-600);
+  color: var(--burgundy-600);
+}
+
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+section {
+  position: relative;
+}
+
+.section-pad {
+  padding: clamp(72px, 10vw, 140px) 0;
+}
+
+::selection {
+  background: var(--burgundy-700);
+  color: var(--paper);
+}
