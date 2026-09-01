@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react';
+import { Link, useLocation } from 'react-router-dom';
 import './Nav.css';
 
-const LINKS = [
+const SECTION_LINKS = [
   { href: '#about', label: 'About' },
   { href: '#listen', label: 'Listen' },
   { href: '#gallery', label: 'Gallery' },
@@ -11,6 +12,8 @@ const LINKS = [
 export default function Nav() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const { pathname } = useLocation();
+  const isHome = pathname === '/';
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 40);
@@ -19,10 +22,14 @@ export default function Nav() {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
+  // On the home page these are same-page anchor jumps; anywhere else they
+  // need to route back to "/" first before the browser can jump to the hash.
+  const sectionHref = (hash: string) => (isHome ? hash : `/${hash}`);
+
   return (
-    <header className={`nav ${scrolled ? 'nav--solid' : ''}`}>
+    <header className={`nav ${scrolled || !isHome ? 'nav--solid' : ''}`}>
       <div className="wrap nav__row">
-        <a href="#top" className="nav__mark">
+        <a href={sectionHref('#top')} className="nav__mark">
 
           <span className="nav__mark-text">
             The Higher Keys
@@ -31,14 +38,17 @@ export default function Nav() {
         </a>
 
         <nav className="nav__links">
-          {LINKS.map((link) => (
-            <a key={link.href} href={link.href} className="nav__link">
+          {SECTION_LINKS.map((link) => (
+            <a key={link.href} href={sectionHref(link.href)} className="nav__link">
               {link.label}
             </a>
           ))}
+          <Link to="/members" className="nav__link">
+            Members
+          </Link>
         </nav>
 
-        <a href="#contact" className="btn btn-outline nav__cta">
+        <a href={sectionHref('#contact')} className="btn btn-outline nav__cta">
           Book Us
         </a>
 
@@ -54,12 +64,15 @@ export default function Nav() {
 
       {open && (
         <div className="nav__sheet">
-          {LINKS.map((link) => (
-            <a key={link.href} href={link.href} onClick={() => setOpen(false)}>
+          {SECTION_LINKS.map((link) => (
+            <a key={link.href} href={sectionHref(link.href)} onClick={() => setOpen(false)}>
               {link.label}
             </a>
           ))}
-          <a href="#contact" onClick={() => setOpen(false)} className="nav__sheet-cta">
+          <Link to="/members" onClick={() => setOpen(false)}>
+            Members
+          </Link>
+          <a href={sectionHref('#contact')} onClick={() => setOpen(false)} className="nav__sheet-cta">
             Book Us
           </a>
         </div>

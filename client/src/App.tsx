@@ -1,24 +1,21 @@
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Nav from './components/Nav';
-import Hero from './components/Hero';
-import About from './components/About';
-import Videos from './components/Videos';
-import Gallery from './components/Gallery';
-import Contact from './components/Contact';
 import Footer from './components/Footer';
+import HomePage from './pages/HomePage';
+import MembersPage from './pages/MembersPage';
 
 export default function App() {
   return (
-    <>
+    <BrowserRouter>
       <div className="grain" />
       <Nav />
       <main>
-        <Hero />
-        <About />
-        <Videos />
-        <Gallery />
-        <Contact />
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/members" element={<MembersPage />} />
+        </Routes>
       </main>
       <Footer />
-    </>
+    </BrowserRouter>
   );
 }
