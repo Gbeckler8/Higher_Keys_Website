@@ -1,7 +1,7 @@
 import { MEMBERS } from '../components/Members';
 import './MembersPage.css';
 
-const PREVIEW_SLOT_COUNT = 7;
+const PREVIEW_SLOT_COUNT = 3;
 
 export default function MembersPage() {
   const openSlots = Math.max(PREVIEW_SLOT_COUNT - MEMBERS.length, 0);
@@ -17,31 +17,36 @@ export default function MembersPage() {
         </p>
       </div>
 
-      <div className="wrap members__grid">
+      <div className="wrap members__list">
         {MEMBERS.map((member) => (
-          <article className="member-card" key={member.name}>
-            <div className="member-card__photo">
+          <article className="member-row" key={member.name}>
+            <div className="member-row__photo">
               {member.image ? (
                 <img src={member.image} alt={member.name} />
               ) : (
-                <div className="member-card__photo-empty" />
+                <div className="member-row__photo-empty" />
               )}
             </div>
-            <h2 className="member-card__name">{member.name}</h2>
-            <p className="member-card__meta">
-              {member.voicePart} &middot; {member.year}
-            </p>
-            {member.role && <p className="member-card__role">{member.role}</p>}
-            {member.bio && <p className="member-card__bio">{member.bio}</p>}
+            <div className="member-row__panel">
+              <h2 className="member-row__name">{member.name}</h2>
+              <p className="member-row__meta">
+                {member.voicePart} &middot; {member.year}
+              </p>
+              {member.hometown && <p className="member-row__hometown">{member.hometown}</p>}
+              {member.role && <p className="member-row__role">{member.role}</p>}
+              {member.bio && <p className="member-row__bio">{member.bio}</p>}
+            </div>
           </article>
         ))}
 
         {Array.from({ length: openSlots }).map((_, i) => (
-          <article className="member-card member-card--empty" key={`empty-${i}`}>
-            <div className="member-card__photo member-card__photo--empty">
+          <article className="member-row member-row--empty" key={`empty-${i}`}>
+            <div className="member-row__photo member-row__photo-empty">
               <span>+</span>
             </div>
-            <p className="member-card__placeholder">Bio coming soon</p>
+            <div className="member-row__panel">
+              <p className="member-row__placeholder">Bio coming soon</p>
+            </div>
           </article>
         ))}
       </div>

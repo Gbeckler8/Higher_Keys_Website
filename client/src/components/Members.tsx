@@ -2,10 +2,11 @@ export type VoicePart = 'Soprano' | 'Alto' | 'Tenor' | 'Bass';
 
 export type Member = {
   name: string;
-  role?: string; // e.g. 'Music Director', 'President' — omit for general members
+  role?: string; 
   voicePart: VoicePart;
-  year: string; // e.g. 'Class of 2027'
-  image?: string; // path in /public/images/members, omit for a placeholder
+  year: string; 
+  hometown?: string; 
+  image?: string; 
   bio?: string;
 };
 
@@ -16,6 +17,7 @@ export const MEMBERS: Member[] = [
     role: 'Co-Music Director',
     voicePart: 'Bass',
     year: 'Junior',
+    hometown: '',
     image: '/images/IMG_0085.jpg',
     bio: 'Gordon Beckler is the goat (literally) and also umm, the Co-Music Director. Idk. Hello Zach.',
   },
