@@ -24,15 +24,15 @@
 }
 
 .members__list {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
   gap: 20px;
   padding-bottom: 40px;
 }
 
 .member-row {
   display: flex;
-  min-height: clamp(280px, 34vw, 420px);
+  min-height: clamp(240px, 22vw, 320px);
   background: var(--ink);
   border-radius: 2px;
   overflow: hidden;
@@ -135,6 +135,10 @@
 }
 
 @media (max-width: 700px) {
+  .members__list {
+    grid-template-columns: 1fr;
+  }
+
   .member-row {
     flex-direction: column;
     min-height: 0;
