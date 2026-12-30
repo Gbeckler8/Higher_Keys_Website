@@ -28,7 +28,7 @@ export default function News() {
         <div className="news__head">
           <span className="index-mark">02</span>
           <span className="eyebrow">What&rsquo;s New</span>
-          <h2 className="news__title">On the road &amp; on record.</h2>
+          <h2 className="news__title">Key Updates.</h2>
         </div>
 
         {POSTS.map((post) => (
