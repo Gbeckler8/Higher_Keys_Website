@@ -13,8 +13,11 @@ export default function About() {
         </div>
 
         <div className="about__body">
+          {/* Previous first paragraph:
+              Founded in 1983 by Audrey Silver and Norman Ryan, The Higher Keys are Brown University's oldest all-gender a cappella group. We love singing jazz, pop, R&B, and more.
+          */}
           <p>
-            Founded in 1983 by Audrey Silver and Norman Ryan, The Higher Keys are Brown University's oldest all-gender a cappella group. We love singing jazz, pop, R&B, and more.
+            Founded in 1983, The Higher Keys is Brown University's oldest all-gender a cappella group. Our unique repertoire, featuring in-house arrangements, comprises an exciting mix of jazz, pop, and R&B.
           </p>
           <p>
             We perform under arches, at campus venues, and on international and domestic tours! Follow us on social media to see where we are performing next! 
