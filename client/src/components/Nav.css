@@ -151,3 +151,19 @@
     display: flex;
   }
 }
+
+/* Keep menu items on one line in mid-sized windows. */
+.nav__link,
+.nav__cta,
+.nav__mark-text {
+  white-space: nowrap;
+}
+
+@media (min-width: 861px) and (max-width: 1080px) {
+  .nav__links {
+    gap: 16px;
+  }
+  .nav__mark-text em {
+    display: none;
+  }
+}

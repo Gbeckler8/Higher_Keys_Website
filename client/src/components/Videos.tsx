@@ -44,7 +44,7 @@ export default function Videos() {
       <div className="wrap">
         <div className="videos__head">
           <div>
-            <span className="index-mark">02</span>
+            <span className="index-mark">03</span>
             <span className="eyebrow">Listen &amp; Watch</span>
             <h2 className="videos__title">Seven-part harmony, live.</h2>
           </div>

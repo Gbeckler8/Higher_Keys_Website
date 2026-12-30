@@ -4,6 +4,7 @@ import './Nav.css';
 
 const SECTION_LINKS = [
   { href: '#about', label: 'About' },
+  { href: '#news', label: "What's New" },
   { href: '#listen', label: 'Listen' },
   { href: '#gallery', label: 'Gallery' },
   { href: '#contact', label: 'Contact' },

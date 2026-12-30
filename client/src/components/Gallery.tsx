@@ -40,7 +40,7 @@ export default function Gallery() {
     <section id="gallery" className="gallery section-pad">
       <div className="wrap">
         <div className="gallery__head">
-          <span className="index-mark">03</span>
+          <span className="index-mark">04</span>
           <span className="eyebrow">Gallery</span>
           <h2 className="gallery__title">On stage &amp; off.</h2>
         </div>
