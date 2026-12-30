@@ -3,10 +3,12 @@ export type VoicePart = 'Soprano' | 'Alto' | 'Tenor' | 'Bass';
 export type Member = {
   name: string;
   role?: string; 
-  voicePart: VoicePart;
-  year: string; 
+  voicePart?: VoicePart | `${VoicePart}${string}`;
+  year: 'Senior' | 'Junior' | 'Sophomore' | 'First-year';
   hometown?: string; 
   image?: string; 
+  /** CSS object-position, to keep the person in frame when the card crops the photo. */
+  focus?: string;
   bio?: string;
 };
 
@@ -20,5 +22,64 @@ export const MEMBERS: Member[] = [
     hometown: '',
     image: '/images/IMG_0085.jpg',
     bio: 'Gordon Beckler is the goat (literally) and also umm, the Co-Music Director. Idk. Hello Zach.',
+  },
+  {
+    name: 'Zach Ulman',
+    role: 'President',
+    voicePart: 'Bass',
+    year: 'Sophomore',
+    image: '/images/members/zach-ulman.jpg',
+    focus: '47% center',
+  },
+  {
+    name: 'Marissa Shaffer',
+    voicePart: 'Alto / Beatboxer',
+    year: 'Senior',
+    image: '/images/members/marissa-shaffer.jpg',
+    focus: '66% center',
+  },
+  {
+    name: 'Laila Muhanna',
+    voicePart: 'Soprano',
+    year: 'Junior',
+    image: '/images/members/laila-muhanna.jpg',
+    focus: '54% center',
+  },
+  {
+    name: 'Junyue Ma',
+    voicePart: 'Alto',
+    year: 'Senior',
+    image: '/images/members/junyue-ma.jpg',
+    focus: '54% center',
+  },
+  {
+    name: 'Jason Chen',
+    voicePart: 'Tenor Daddy',
+    year: 'Junior',
+    image: '/images/members/jason-chen.jpg',
+    focus: '36% center',
+  },
+  {
+    name: 'Coral Gimbernard',
+    voicePart: 'Soprano',
+    year: 'Junior',
+    image: '/images/members/coral-gimbernard.jpg',
+    focus: '48% center',
+  },
+  {
+    name: 'Charles McPherson',
+    role: 'Business Manager',
+    voicePart: 'Bass',
+    year: 'Sophomore',
+    image: '/images/members/charles-mcpherson.jpg',
+    focus: '48% center',
+  },
+  {
+    name: 'Anneliese Baum',
+    role: 'IGCAC Rep',
+    voicePart: 'Soprano',
+    year: 'Senior',
+    image: '/images/members/anneliese-baum.jpg',
+    focus: '80% center',
   },
 ];

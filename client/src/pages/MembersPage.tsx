@@ -3,6 +3,16 @@ import './MembersPage.css';
 
 const PREVIEW_SLOT_COUNT = 3;
 
+const YEAR_ORDER = ['Senior', 'Junior', 'Sophomore', 'First-year'];
+const lastName = (name: string) => name.slice(name.lastIndexOf(' ') + 1);
+
+/** Seniors first, then alphabetical by last name within each class year. */
+const ROSTER = [...MEMBERS].sort(
+  (a, b) =>
+    YEAR_ORDER.indexOf(a.year) - YEAR_ORDER.indexOf(b.year) ||
+    lastName(a.name).localeCompare(lastName(b.name)),
+);
+
 export default function MembersPage() {
   const openSlots = Math.max(PREVIEW_SLOT_COUNT - MEMBERS.length, 0);
 
@@ -18,11 +28,11 @@ export default function MembersPage() {
       </div>
 
       <div className="wrap members__list">
-        {MEMBERS.map((member) => (
+        {ROSTER.map((member) => (
           <article className="member-row" key={member.name}>
             <div className="member-row__photo">
               {member.image ? (
-                <img src={member.image} alt={member.name} />
+                <img src={member.image} alt={member.name} style={{ objectPosition: member.focus }} />
               ) : (
                 <div className="member-row__photo-empty" />
               )}
@@ -30,7 +40,7 @@ export default function MembersPage() {
             <div className="member-row__panel">
               <h2 className="member-row__name">{member.name}</h2>
               <p className="member-row__meta">
-                {member.voicePart} &middot; {member.year}
+                {[member.voicePart, member.year].filter(Boolean).join(' · ')}
               </p>
               {member.hometown && <p className="member-row__hometown">{member.hometown}</p>}
               {member.role && <p className="member-row__role">{member.role}</p>}
