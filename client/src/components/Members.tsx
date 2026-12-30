@@ -20,7 +20,8 @@ export const MEMBERS: Member[] = [
     voicePart: 'Bass',
     year: 'Junior',
     hometown: '',
-    image: '/images/IMG_0085.jpg',
+    image: '/images/members/gordon-beckler.webp',
+    focus: '54% center',
     bio: 'Gordon Beckler is the goat (literally) and also umm, the Co-Music Director. Idk. Hello Zach.',
   },
   {

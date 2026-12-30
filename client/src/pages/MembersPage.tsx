@@ -22,8 +22,7 @@ export default function MembersPage() {
         <span className="eyebrow">The Roster</span>
         <h1 className="members__title">Meet the Keys.</h1>
         <p className="members__lede">
-          Seven-part harmony needs seven people to sing it. Here's who's currently
-          bringing the Great American Songbook to life.
+          See the wonderful Keys family here!
         </p>
       </div>
 
