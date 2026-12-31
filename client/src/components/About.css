@@ -50,6 +50,27 @@
   margin-top: 20px;
 }
 
+.about__socials {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin: 20px 0 0;
+  padding: 0;
+}
+
+.about__socials a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: var(--burgundy-700);
+}
+
+.about__socials a:hover {
+  text-decoration: underline;
+}
+
 .about__figure {
   margin-top: 40px;
   overflow: hidden;

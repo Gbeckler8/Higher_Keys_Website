@@ -1,4 +1,5 @@
 import './Videos.css';
+import { SpotifyIcon } from './icons';
 
 /**
  * Drop in real performance videos by pasting the YouTube video ID
@@ -6,7 +7,7 @@ import './Videos.css';
  * show an elegant "coming soon" placeholder instead of a broken embed.
  */
 const VIDEOS: { id: string | null; title: string; caption: string }[] = [
-  { id: 'Hkv6JrmwoCE', title: 'Come Fly With Me', caption: 'The Higher Keys' },
+  { id: 'h9LGSIAoH4s', title: 'Love Never Felt So Good', caption: 'The Higher Keys' },
   { id: 'N4hQkAJyvBs', title: 'Fly Me to the Moon', caption: 'The Higher Keys' },
   { id: '-2SgsqQI7qE', title: 'Gershwin Medley', caption: 'The Higher Keys' },
 ];
@@ -48,14 +49,25 @@ export default function Videos() {
             <span className="eyebrow">Listen &amp; Watch</span>
             <h2 className="videos__title">Enjoy our performances!</h2>
           </div>
-          <a
-            href="https://www.youtube.com/@TheHigherKeys"
-            target="_blank"
-            rel="noreferrer"
-            className="btn btn-outline-dark videos__channel"
-          >
-            Full Channel &rarr;
-          </a>
+          <div className="videos__links">
+            <a
+              href="https://open.spotify.com/artist/7vaK0nWgmCn9cBW8OtJLrq"
+              target="_blank"
+              rel="noreferrer"
+              className="btn btn-outline-dark videos__channel"
+            >
+              <SpotifyIcon />
+              Listen on Spotify &rarr;
+            </a>
+            <a
+              href="https://www.youtube.com/@TheHigherKeys"
+              target="_blank"
+              rel="noreferrer"
+              className="btn btn-outline-dark videos__channel"
+            >
+              Full Channel &rarr;
+            </a>
+          </div>
         </div>
 
         <div className="videos__grid">

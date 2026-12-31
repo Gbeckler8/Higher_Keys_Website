@@ -8,7 +8,7 @@ export default async function handler(req, res) {
     return res.status(405).json({ error: 'Method not allowed.' });
   }
 
-  const { name, email, event, message } = req.body ?? {};
+  const { name, email, message } = req.body ?? {};
 
   if (typeof name !== 'string' || !name.trim()) {
     return res.status(400).json({ error: 'Name is required.' });
@@ -23,7 +23,6 @@ export default async function handler(req, res) {
   const submission = {
     name: name.trim().slice(0, 200),
     email: email.trim().slice(0, 200),
-    event: typeof event === 'string' ? event.trim().slice(0, 200) : '',
     message: message.trim().slice(0, 4000),
   };
 
@@ -43,7 +42,6 @@ export default async function handler(req, res) {
       text: [
         `Name: ${submission.name}`,
         `Email: ${submission.email}`,
-        `Event: ${submission.event || '—'}`,
         '',
         submission.message,
       ].join('\n'),

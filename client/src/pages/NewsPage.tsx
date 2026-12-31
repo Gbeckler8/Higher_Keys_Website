@@ -9,18 +9,8 @@ type Post = {
   photos: { src: string; alt: string }[];
 };
 
-/** Shown in this order. Add a post by adding an entry here; photos go in /public/images/news. */
+/** Shown in this order, newest first. Add a post by adding an entry here; photos go in /public/images/news. */
 const POSTS: Post[] = [
-  {
-    date: 'October 2026',
-    title: 'Autumn in Stowe',
-    body: 'In October 2026, The Higher Keys had the wonderful opportunity of performing at a private event in Stowe, Vermont! The autumn foliage and picturesque landscapes were almost as beautiful as the memories we made with each other ❤️',
-    photos: [
-      { src: '/images/news/stowe-group.jpg', alt: 'Five Keys in front of the Stowe, Vermont sign' },
-      { src: '/images/news/stowe-mountain.jpg', alt: 'A lodge and fall foliage below a mountain in Stowe' },
-      { src: '/images/news/stowe-stream.jpg', alt: 'A rocky stream running through autumn woods' },
-    ],
-  },
   {
     date: 'December 2026',
     title: 'EP & Album Release Party',
@@ -29,6 +19,16 @@ const POSTS: Post[] = [
     photos: [
       { src: '/images/news/old-familiar-places.jpg', alt: 'Cover of the EP Old Familiar Places' },
       { src: '/images/news/burgundy-christmas.jpg', alt: 'Cover of the album A Burgundy Christmas' },
+    ],
+  },
+  {
+    date: 'October 2026',
+    title: 'Autumn in Stowe',
+    body: 'In October 2026, The Higher Keys had the wonderful opportunity of performing at a private event in Stowe, Vermont! The autumn foliage and picturesque landscapes were almost as beautiful as the memories we made with each other ❤️',
+    photos: [
+      { src: '/images/news/stowe-group.jpg', alt: 'Five Keys in front of the Stowe, Vermont sign' },
+      { src: '/images/news/stowe-mountain.jpg', alt: 'A lodge and fall foliage below a mountain in Stowe' },
+      { src: '/images/news/stowe-stream.jpg', alt: 'A rocky stream running through autumn woods' },
     ],
   },
 ];

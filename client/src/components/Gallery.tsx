@@ -42,7 +42,7 @@ export default function Gallery() {
         <div className="gallery__head">
           <span className="index-mark">03</span>
           <span className="eyebrow">Gallery</span>
-          <h2 className="gallery__title">On stage &amp; off.</h2>
+          <h2 className="gallery__title">On stage &amp; off</h2>
         </div>
 
         <div className="gallery__grid">

@@ -1,15 +1,8 @@
 import { FormEvent, useState } from 'react';
 import './Contact.css';
-import { MailIcon, InstagramIcon, YoutubeIcon, SpotifyIcon } from './icons';
+import { SOCIALS } from './socials';
 
 type Status = 'idle' | 'sending' | 'success' | 'error';
-
-const SOCIALS = [
-  { label: 'Email', value: 'higher_keys@brown.edu', href: 'mailto:higher_keys@brown.edu', icon: MailIcon },
-  { label: 'Instagram', value: '@thehigherkeys', href: 'https://www.instagram.com/thehigherkeys/', icon: InstagramIcon },
-  { label: 'YouTube', value: '@TheHigherKeys', href: 'https://www.youtube.com/@TheHigherKeys', icon: YoutubeIcon },
-  { label: 'Spotify', value: 'The Higher Keys', href: 'https://open.spotify.com/artist/7vaK0nWgmCn9cBW8OtJLrq', icon: SpotifyIcon },
-];
 
 export default function Contact() {
   const [status, setStatus] = useState<Status>('idle');
@@ -76,10 +69,6 @@ export default function Contact() {
           <div className="contact__field">
             <label htmlFor="email">Email</label>
             <input id="email" name="email" type="email" required autoComplete="email" />
-          </div>
-          <div className="contact__field">
-            <label htmlFor="event">Event / occasion</label>
-            <input id="event" name="event" type="text" placeholder="e.g. Spring formal, arch sing" />
           </div>
           <div className="contact__field">
             <label htmlFor="message">Message</label>

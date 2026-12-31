@@ -80,6 +80,6 @@ export const MEMBERS: Member[] = [
     voicePart: 'Soprano',
     year: 'Senior',
     image: '/images/members/anneliese-baum.jpg',
-    focus: '80% center',
+    focus: '53% center',
   },
 ];

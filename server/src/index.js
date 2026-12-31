@@ -28,7 +28,7 @@ app.get('/api/health', (_req, res) => {
 });
 
 app.post('/api/contact', async (req, res) => {
-  const { name, email, event, message } = req.body ?? {};
+  const { name, email, message } = req.body ?? {};
 
   if (typeof name !== 'string' || !name.trim()) {
     return res.status(400).json({ error: 'Name is required.' });
@@ -43,7 +43,6 @@ app.post('/api/contact', async (req, res) => {
   const submission = {
     name: name.trim().slice(0, 200),
     email: email.trim().slice(0, 200),
-    event: typeof event === 'string' ? event.trim().slice(0, 200) : '',
     message: message.trim().slice(0, 4000),
     receivedAt: new Date().toISOString(),
   };
