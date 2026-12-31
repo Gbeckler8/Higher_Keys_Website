@@ -46,7 +46,7 @@ export default function Videos() {
           <div>
             <span className="index-mark">02</span>
             <span className="eyebrow">Listen &amp; Watch</span>
-            <h2 className="videos__title">Seven-part harmony, live.</h2>
+            <h2 className="videos__title">Enjoy our performances!</h2>
           </div>
           <a
             href="https://www.youtube.com/@TheHigherKeys"

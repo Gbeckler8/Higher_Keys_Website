@@ -11,10 +11,10 @@ type Tile = {
 const TILES: Tile[] = [
   { src: '/images/group-photo.jpg', alt: 'The Higher Keys, full group photo', caption: 'The Keys, Spring 2024', span: 'big' },
   { src: '/images/performance-1.jpg', alt: 'The Higher Keys performing at the RISD Drag Show', caption: 'RISD Drag Show, 2024', span: 'wide' },
-  { src: '/images/holiday-lights.webp', alt: 'The Higher Keys on a bridge strung with holiday lights', caption: 'Holiday lights' },
-  { src: '/images/onesie-night.webp', alt: 'The Higher Keys in animal onesies outside a brick building', caption: 'Onesie night' },
+  { src: '/images/holiday-lights.webp', alt: 'The Higher Keys on a bridge strung with holiday lights', caption: 'Gig at the Roger Williams Zoo' },
+  { src: '/images/onesie-night.webp', alt: 'The Higher Keys in animal onesies outside a brick building', caption: 'Baby Arch 2026' },
   { src: '/images/family-weekend-concert.webp', alt: 'The Higher Keys after their Family Weekend concert', caption: 'Family Weekend Concert', span: 'big' },
-  { src: '/images/red-panda.webp', alt: 'The Higher Keys posing with a red panda mascot', caption: 'With a red panda friend', span: 'big' },
+  { src: '/images/red-panda.webp', alt: 'The Higher Keys posing with a red panda mascot', caption: 'The Keys with Roger the Red Panda', span: 'big' },
 ];
 
 function GalleryTile({ src, alt, caption, span }: Tile) {
