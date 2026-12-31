@@ -22,7 +22,6 @@ export const MEMBERS: Member[] = [
     hometown: '',
     image: '/images/members/gordon-beckler.webp',
     focus: '54% center',
-    bio: 'Gordon Beckler is the goat (literally) and also umm, the Co-Music Director. Idk. Hello Jason.',
   },
   {
     name: 'Zach Ulman',
@@ -55,7 +54,7 @@ export const MEMBERS: Member[] = [
   },
   {
     name: 'Jason Chen',
-    voicePart: 'Tenor Daddy',
+    voicePart: 'Tenor',
     year: 'Junior',
     image: '/images/members/jason-chen.jpg',
     focus: '36% center',
