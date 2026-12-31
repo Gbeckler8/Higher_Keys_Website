@@ -1,5 +1,7 @@
 .news {
-  background: var(--paper-dim);
+  background: var(--paper);
+  min-height: 70vh;
+  padding-top: calc(96px + 48px);
 }
 
 .news__head {
@@ -11,7 +13,7 @@
 
 .news__title {
   margin-top: 4px;
-  font-size: clamp(2rem, 3.6vw, 3rem);
+  font-size: clamp(2.4rem, 4.4vw, 3.6rem);
   color: var(--ink);
 }
 

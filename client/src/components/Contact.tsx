@@ -41,7 +41,7 @@ export default function Contact() {
     <section id="contact" className="contact section-pad">
       <div className="wrap contact__grid">
         <div className="contact__intro">
-          <span className="index-mark">05</span>
+          <span className="index-mark">04</span>
           <span className="eyebrow">Get In Touch</span>
           <h2 className="contact__title">
             Book the Keys

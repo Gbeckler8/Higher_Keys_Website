@@ -1,4 +1,4 @@
-import './News.css';
+import './NewsPage.css';
 
 type Post = {
   date: string;
@@ -21,20 +21,19 @@ const POSTS: Post[] = [
   },
 ];
 
-export default function News() {
+export default function NewsPage() {
   return (
-    <section id="news" className="news section-pad">
+    <section className="news section-pad">
       <div className="wrap">
         <div className="news__head">
-          <span className="index-mark">02</span>
           <span className="eyebrow">What&rsquo;s New</span>
-          <h2 className="news__title">Key Updates.</h2>
+          <h1 className="news__title">Key Updates.</h1>
         </div>
 
         {POSTS.map((post) => (
           <article className="news__post" key={post.title}>
             <p className="news__date">{post.date}</p>
-            <h3 className="news__post-title">{post.title}</h3>
+            <h2 className="news__post-title">{post.title}</h2>
             <p className="news__body">{post.body}</p>
             <div className="news__photos">
               {post.photos.map((photo) => (

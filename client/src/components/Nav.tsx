@@ -4,7 +4,6 @@ import './Nav.css';
 
 const SECTION_LINKS = [
   { href: '#about', label: 'About' },
-  { href: '#news', label: "What's New" },
   { href: '#listen', label: 'Listen' },
   { href: '#gallery', label: 'Gallery' },
   { href: '#contact', label: 'Contact' },
@@ -44,6 +43,9 @@ export default function Nav() {
               {link.label}
             </a>
           ))}
+          <Link to="/news" className="nav__link">
+            What's New
+          </Link>
           <Link to="/members" className="nav__link">
             Members
           </Link>
@@ -70,6 +72,9 @@ export default function Nav() {
               {link.label}
             </a>
           ))}
+          <Link to="/news" onClick={() => setOpen(false)}>
+            What's New
+          </Link>
           <Link to="/members" onClick={() => setOpen(false)}>
             Members
           </Link>
