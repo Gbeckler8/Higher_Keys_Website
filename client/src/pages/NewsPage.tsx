@@ -4,8 +4,6 @@ type Post = {
   date: string;
   title: string;
   body: string;
-  /** Shown under the body, e.g. the caption from our Instagram post. */
-  quote?: string[];
   /** 'burgundy' is a dark card with white text and smaller, cover-sized photos. */
   theme?: 'burgundy';
   photos: { src: string; alt: string }[];
@@ -27,10 +25,6 @@ const POSTS: Post[] = [
     date: 'December 2026',
     title: 'EP & Album Release Party',
     body: 'In December 2026, we had a joint EP-Album Release party as we released Old Familiar Places, recorded in May 2025, and A Burgundy Christmas, recorded in February 2026!',
-    quote: [
-      'two albums, one party, and lots of feelings',
-      'come celebrate the release of our newest EP and album, Old Familiar Places and A Burgundy Christmas with us!!',
-    ],
     theme: 'burgundy',
     photos: [
       { src: '/images/news/old-familiar-places.jpg', alt: 'Cover of the EP Old Familiar Places' },
@@ -54,13 +48,6 @@ export default function NewsPage() {
             <p className="news__date">{post.date}</p>
             <h2 className="news__post-title">{post.title}</h2>
             <p className="news__body">{post.body}</p>
-            {post.quote && (
-              <blockquote className="news__quote">
-                {post.quote.map((line) => (
-                  <p key={line}>{line}</p>
-                ))}
-              </blockquote>
-            )}
             <div className="news__photos">
               {post.photos.map((photo) => (
                 <img key={photo.src} src={photo.src} alt={photo.alt} width={1200} height={1200} loading="lazy" />

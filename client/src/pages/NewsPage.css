@@ -71,15 +71,6 @@
   }
 }
 
-.news__quote {
-  margin: 20px 0 0;
-  padding-left: 18px;
-  max-width: 620px;
-  border-left: 2px solid currentColor;
-  font-family: var(--font-display);
-  font-style: italic;
-}
-
 .news__post.news__post--burgundy {
   padding: clamp(56px, 7vw, 96px) 0;
   border-top: none;
