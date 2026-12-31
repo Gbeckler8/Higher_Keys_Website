@@ -41,15 +41,16 @@ const POSTS: Post[] = [
 
 export default function NewsPage() {
   return (
-    <section className="news section-pad">
-      <div className="wrap">
-        <div className="news__head">
-          <span className="eyebrow">What&rsquo;s New</span>
-          <h1 className="news__title">Key Updates.</h1>
-        </div>
+    <section className="news">
+      <div className="wrap news__head">
+        <span className="eyebrow">What&rsquo;s New</span>
+        <h1 className="news__title">Key Updates.</h1>
+      </div>
 
-        {POSTS.map((post) => (
-          <article className={`news__post ${post.theme ? `news__post--${post.theme}` : ''}`} key={post.title}>
+      {POSTS.map((post) => (
+        // Each post is full width so a themed background can span the page.
+        <article className={`news__post ${post.theme ? `news__post--${post.theme}` : ''}`} key={post.title}>
+          <div className="wrap">
             <p className="news__date">{post.date}</p>
             <h2 className="news__post-title">{post.title}</h2>
             <p className="news__body">{post.body}</p>
@@ -65,9 +66,9 @@ export default function NewsPage() {
                 <img key={photo.src} src={photo.src} alt={photo.alt} width={1200} height={1200} loading="lazy" />
               ))}
             </div>
-          </article>
-        ))}
-      </div>
+          </div>
+        </article>
+      ))}
     </section>
   );
 }
